@@ -48,6 +48,17 @@ Click an image to view it at full resolution. Usage figures are demo data.
 
 [View the Usage tab in dark mode](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-usage-dark.png).
 
+## Release
+
+Bump `version` in `package.json` and `gui/plugin.toml` together, commit, then:
+
+```sh
+git tag v1.0.3
+git push origin v1.0.3
+```
+
+GitHub Actions publishes that tag. No npm token.
+
 ## Develop
 
 ```sh
