@@ -1,7 +1,7 @@
 #:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
 id = "model-switcher"
 name = "Model switcher"
-version = "1.0.0"
+version = "1.0.2"
 contract = "1.22"
 description = "Switch models across every provider and compare recorded usage by provider, model or agent"
 entry = "init.ts"

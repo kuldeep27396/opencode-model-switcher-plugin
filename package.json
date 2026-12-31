@@ -1,8 +1,13 @@
 {
   "name": "opencode-model-switcher-plugin",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Switch models across every provider and compare recorded usage by provider, model or agent in OpenCode Desktop",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kuldeep27396/opencode-model-switcher-plugin.git"
+  },
+  "homepage": "https://github.com/kuldeep27396/opencode-model-switcher-plugin#readme",
   "type": "module",
   "exports": {
     "./gui-experimental": "./gui/plugin.toml"

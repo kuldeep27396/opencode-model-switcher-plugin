@@ -2,15 +2,9 @@
 
 An [OpenCode Desktop](https://opencode.ai/docs/build/plugins/gui) plugin: switch models across every provider and see your recorded usage while you do.
 
-![Composer toolbar with the Model switcher button](docs/after-toolbar-light.png)
-
-| Models | Usage |
-| --- | --- |
-| ![Models tab](docs/after-models-light.png) | ![Usage tab](docs/after-usage-light.png) |
-
 ## Install
 
-Add it to `plugins` in `opencode.jsonc` (global: `~/.config/opencode/opencode.jsonc`):
+Add [`opencode-model-switcher-plugin`](https://www.npmjs.com/package/opencode-model-switcher-plugin) to `plugins` in your `opencode.json` or `opencode.jsonc`:
 
 ```jsonc
 {
@@ -36,7 +30,23 @@ OpenCode Desktop asks you to enable the plugin the first time (Settings → Exte
 
 Numbers come from the server's `GET /api/experimental/session/stats` and `GET /api/experimental/usage/limits`. The stats endpoint has no agent dimension, so agent totals are read on demand from assistant messages (numbers only, never text). Costs are what OpenCode recorded; subscription allowances that the server doesn't expose are not shown.
 
-![Usage tab, dark](docs/after-usage-dark.png)
+## Screenshots
+
+Click an image to view it at full resolution. Usage figures are demo data.
+
+### Composer toolbar
+
+[![Composer toolbar with the Model switcher button next to the effort control](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-toolbar-light.png)](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-toolbar-light.png)
+
+### Models
+
+[![Models tab with provider filters and sorting](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-models-light.png)](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-models-light.png)
+
+### Usage
+
+[![Usage tab with cost, activity, and a provider breakdown](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-usage-light.png)](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-usage-light.png)
+
+[View the Usage tab in dark mode](https://raw.githubusercontent.com/kuldeep27396/opencode-model-switcher-plugin/main/docs/after-usage-dark.png).
 
 ## Develop
 
