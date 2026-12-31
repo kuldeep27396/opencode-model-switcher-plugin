@@ -19,7 +19,7 @@ Add it to `plugins` in `opencode.jsonc` (global: `~/.config/opencode/opencode.js
 }
 ```
 
-Until it is published to npm, point at a local checkout instead:
+For local development, point at a checkout instead:
 
 ```jsonc
 {
