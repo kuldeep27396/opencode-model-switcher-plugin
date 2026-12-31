@@ -1,0 +1,31 @@
+{
+  "name": "opencode-model-switcher-plugin",
+  "version": "1.0.0",
+  "description": "Switch models across every provider and compare recorded usage by provider, model or agent in OpenCode Desktop",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p gui/tsconfig.json",
+    "test": "bun test"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "model-switcher",
+    "usage"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.0"
+  }
+}
